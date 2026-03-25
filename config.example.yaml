@@ -1,0 +1,28 @@
+# Employee Monitoring Agent Configuration
+
+# API Server URL
+server_url: http://localhost:8080
+
+# Agent hostname (will be auto-detected if not specified)
+hostname: ""
+
+# API Token (generated on registration, leave empty on first run)
+api_token: ""
+
+# Heartbeat interval (how often to send heartbeat to server)
+heartbeat_interval: 30s
+
+# Screenshot capture interval
+screenshot_interval: 300s
+
+# Activity tracking interval
+activity_interval: 60s
+
+# Idle threshold (seconds before user is considered idle)
+idle_threshold: 300
+
+# Update check interval
+update_check_interval: 3600s
+
+# Logging level (debug, info, warn, error)
+log_level: info
